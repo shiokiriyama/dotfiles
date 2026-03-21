@@ -15,8 +15,8 @@
     "editor.defaultFormatter": "vscode.json-language-features"
   },
   "[markdown]": {
-    "editor.defaultFormatter": "yzhang.markdown-all-in-one",
-    "files.trimTrailingWhitespace": false,
+    "editor.defaultFormatter": "esbenp.prettier-vscode",
+    "files.trimTrailingWhitespace": false
   },
   "[python]": {
     "editor.defaultFormatter": "ms-python.black-formatter"
@@ -33,6 +33,8 @@
   "breadcrumbs.enabled": true,
   "breadcrumbs.symbolSortOrder": "type",
   "chat.commandCenter.enabled": false,
+  "chat.disableAIFeatures": true,
+  "chat.viewSessions.orientation": "stacked",
   "color-highlight.markerType": "underline",
   "color-highlight.markRuler": false,
   "cSpell.userWords": [],
@@ -48,7 +50,7 @@
   "editor.cursorStyle": "line-thin",
   "editor.defaultFormatter": "esbenp.prettier-vscode",
   "editor.dragAndDrop": false,
-  "editor.fontFamily": "'更紗等幅ゴシック J', monospace",
+  "editor.fontFamily": "'Sarasa Mono J', monospace",
   "editor.fontSize": 14,
   "editor.fontWeight": "400",
   "editor.formatOnPaste": false,
@@ -107,6 +109,10 @@
   "html.format.indentInnerHtml": true,
   "html.format.unformatted": null,
   "html.format.wrapLineLength": 0,
+  "indentRainbow.colors": [
+    "rgba(255, 255, 255, 0.1)",
+    "rgba(128, 128, 128, 0.1)"
+  ],
   "insertDateString.format": "YYYY-MM-DD'T'hh:mm:ss+09:00",
   "liveSassCompile.settings.autoprefix": false,
   "liveSassCompile.settings.formats": [
@@ -121,6 +127,10 @@
   "liveSassCompile.settings.showOutputWindowOn": "None",
   "markdown.extension.print.pureHtml": true,
   "markdown.extension.print.imgToBase64": true,
+  "markdown.styles": [
+    "./styles/markdown-custom.css"
+  ],
+  "markdown-pdf.executablePath": "C:\\Users\\admin\\AppData\\Local\\Google\\Chrome\\Application\\chrome.exe",
   "prettier.jsxSingleQuote": true,
   "prettier.singleQuote": true,
   "python.defaultInterpreterPath": "C:\\Python\\python.exe",
@@ -135,16 +145,21 @@
   "window.zoomLevel": 0,
   "workbench.activityBar.location": "hidden",
   "workbench.colorCustomizations": {
-    "editor.background": "#1b1c16", // #272822(monokai)
-    "editorRuler.foreground": "#fff1"
+    "_default.editor.background": "#272822",
+    "editor.background": "#1b1c17ff",
+    "editorRuler.foreground": "#fff1",
+    "_default.editorWhitespace.foreground": "#464741",
+    "editorWhitespace.foreground": "#666f"
   },
   "workbench.colorTheme": "Monokai",
   "workbench.editor.closeEmptyGroups": false,
   "workbench.editor.labelFormat": "short",
   "workbench.editor.tabActionCloseVisibility": false,
   "workbench.editor.tabSizing": "shrink",
+  "workbench.iconTheme": "material-icon-theme",
   "workbench.layoutControl.enabled": false,
   "workbench.panel.defaultLocation": "right",
-  "workbench.startupEditor": "none",
   "workbench.secondarySideBar.defaultVisibility": "hidden",
+  "workbench.startupEditor": "none",
+  "workbench.tree.indent": 16
 }
