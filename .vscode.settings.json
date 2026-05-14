@@ -113,7 +113,7 @@
     "rgba(255, 255, 255, 0.1)",
     "rgba(128, 128, 128, 0.1)"
   ],
-  "insertDateString.format": "YYYY-MM-DD'T'hh:mm:ss+09:00",
+  "insertDateString.format": "YYYY-MM-DDThh:mm:ss+09:00",
   "liveSassCompile.settings.autoprefix": false,
   "liveSassCompile.settings.formats": [
     {
@@ -156,10 +156,13 @@
   "workbench.editor.labelFormat": "short",
   "workbench.editor.tabActionCloseVisibility": false,
   "workbench.editor.tabSizing": "shrink",
+  "workbench.editor.useModal": "off",
   "workbench.iconTheme": "material-icon-theme",
   "workbench.layoutControl.enabled": false,
   "workbench.panel.defaultLocation": "right",
   "workbench.secondarySideBar.defaultVisibility": "hidden",
+  "workbench.settings.alwaysShowAdvancedSettings": true,
+  "workbench.settings.editor": "json",
   "workbench.startupEditor": "none",
   "workbench.tree.indent": 16
 }
