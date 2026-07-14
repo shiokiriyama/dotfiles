@@ -50,6 +50,7 @@
   "editor.cursorStyle": "line-thin",
   "editor.defaultFormatter": "esbenp.prettier-vscode",
   "editor.dragAndDrop": false,
+  "editor.emptySelectionClipboard": false,
   "editor.fontFamily": "'Sarasa Mono J', monospace",
   "editor.fontSize": 14,
   "editor.fontWeight": "400",
@@ -164,5 +165,5 @@
   "workbench.settings.alwaysShowAdvancedSettings": true,
   "workbench.settings.editor": "json",
   "workbench.startupEditor": "none",
-  "workbench.tree.indent": 16
+  "workbench.tree.indent": 16,
 }
