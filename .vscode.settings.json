@@ -19,7 +19,7 @@
     "files.trimTrailingWhitespace": false
   },
   "[python]": {
-    "editor.defaultFormatter": "ms-python.black-formatter"
+    "editor.defaultFormatter": "charliermarsh.ruff"
   },
   "[scss]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode"
@@ -27,17 +27,12 @@
   "[typescript]": {
     "editor.defaultFormatter": "esbenp.prettier-vscode"
   },
-  "black-formatter.args": [
-    "--skip-string-normalization"
-  ],
   "breadcrumbs.enabled": true,
   "breadcrumbs.symbolSortOrder": "type",
-  "chat.commandCenter.enabled": false,
   "chat.disableAIFeatures": true,
   "chat.viewSessions.orientation": "stacked",
   "color-highlight.markerType": "underline",
   "color-highlight.markRuler": false,
-  "cSpell.userWords": [],
   "diffEditor.ignoreTrimWhitespace": false,
   "diffEditor.renderSideBySide": false,
   "editor.codeActionsOnSave": {
@@ -92,6 +87,10 @@
   "explorer.enableDragAndDrop": false,
   "explorer.sortOrder": "type",
   "files.autoGuessEncoding": true,
+  "files.associations": {
+    "*.log": "plaintext",
+    "*.conf": "ini"
+  },
   "files.eol": "\n",
   "files.exclude": {
     "**/*.map": true,
@@ -111,31 +110,27 @@
   "html.format.unformatted": null,
   "html.format.wrapLineLength": 0,
   "indentRainbow.colors": [
-    "rgba(255, 255, 255, 0.1)",
-    "rgba(128, 128, 128, 0.1)"
+    "rgba(255,255,64,0.3)",
+    "rgba(127,255,127,0.3)",
+    "rgba(255,127,255,0.3)",
+    "rgba(79,236,236,0.3)"
   ],
+  "indentRainbow.errorColor": "rgba(128,32,32,0.6)",
+  "indentRainbow.excludedLanguages": [
+    "plaintext"
+  ],
+  "indentRainbow.indicatorStyle": "light",
+  "indentRainbow.lightIndicatorStyleLineWidth": 1,
+  "indentRainbow.tabmixColor": "rgba(128,32,96,0.6)",
   "insertDateString.format": "YYYY-MM-DDThh:mm:ss+09:00",
-  "liveSassCompile.settings.autoprefix": false,
-  "liveSassCompile.settings.formats": [
-    {
-      "extensionName": ".min.css",
-      "format": "compressed",
-      "savePath": "~/../css",
-      "savePathReplacementPairs": null
-    }
-  ],
-  "liveSassCompile.settings.showAnnouncements": false,
-  "liveSassCompile.settings.showOutputWindowOn": "None",
   "markdown.extension.print.pureHtml": true,
   "markdown.extension.print.imgToBase64": true,
-  "markdown.styles": [
-    "./styles/markdown-custom.css"
-  ],
-  "markdown-pdf.executablePath": "C:\\Users\\admin\\AppData\\Local\\Google\\Chrome\\Application\\chrome.exe",
+  "markdown-pdf.executablePath": "C:\\Users\\slash\\AppData\\Local\\Google\\Chrome\\Application\\chrome.exe",
   "prettier.jsxSingleQuote": true,
   "prettier.singleQuote": true,
-  "python.defaultInterpreterPath": "C:\\Python\\python.exe",
-  "python.formatting.provider": "black",
+  "ruff.interpreter": [
+    "C:\\Users\\slash\\AppData\\Local\\Programs\\Python\\Python314\\python.exe"
+  ],
   "scss.format.newlineBetweenRules": false,
   "scss.format.newlineBetweenSelectors": false,
   "terminal.integrated.defaultProfile.windows": "Git Bash",
@@ -155,6 +150,7 @@
   "workbench.colorTheme": "Monokai",
   "workbench.editor.closeEmptyGroups": false,
   "workbench.editor.labelFormat": "short",
+  "workbench.editor.languageDetection": false,
   "workbench.editor.tabActionCloseVisibility": false,
   "workbench.editor.tabSizing": "shrink",
   "workbench.editor.useModal": "off",
@@ -165,5 +161,5 @@
   "workbench.settings.alwaysShowAdvancedSettings": true,
   "workbench.settings.editor": "json",
   "workbench.startupEditor": "none",
-  "workbench.tree.indent": 16,
+  "workbench.tree.indent": 16
 }
